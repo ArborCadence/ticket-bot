@@ -36,15 +36,15 @@
     "140": {
       "categories": {
         "III": {
-          "available": 0,
+          "available": 4,
           "price": "65.00 €"
         },
         "IV": {
-          "available": 0,
+          "available": 2,
           "price": "55.00 €"
         },
         "IV (ermäßigt)": {
-          "available": 1,
+          "available": 2,
           "price": "35.00 €"
         },
         "V": {
