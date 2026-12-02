@@ -1,5 +1,5 @@
 {
-  "failures": 1,
+  "failures": 0,
   "matches": {
     "138": {
       "categories": {
@@ -48,15 +48,15 @@
           "price": "40.00 €"
         },
         "IV": {
-          "available": 3,
+          "available": 4,
           "price": "55.00 €"
         },
         "IV (ermäßigt)": {
-          "available": 5,
+          "available": 3,
           "price": "40.00 €"
         },
         "V": {
-          "available": 10,
+          "available": 11,
           "price": "30.00 €"
         }
       },
