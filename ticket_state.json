@@ -1,20 +1,6 @@
 {
   "failures": 0,
   "matches": {
-    "138": {
-      "categories": {
-        "III": {
-          "available": 0,
-          "price": "75.00 €"
-        },
-        "V": {
-          "available": 0,
-          "price": "35.00 €"
-        }
-      },
-      "date": "08.12.2026 21:00",
-      "title": "FC Bayern München - Slavia Prag"
-    },
     "141": {
       "categories": {
         "III": {
