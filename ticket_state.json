@@ -12,7 +12,7 @@
           "price": "40.00 €"
         },
         "IV": {
-          "available": 1,
+          "available": 0,
           "price": "55.00 €"
         },
         "IV (ermäßigt)": {
@@ -20,7 +20,7 @@
           "price": "40.00 €"
         },
         "V": {
-          "available": 1,
+          "available": 0,
           "price": "30.00 €"
         }
       },
