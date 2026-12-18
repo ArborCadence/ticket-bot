@@ -1,32 +1,6 @@
 {
   "failures": 0,
   "matches": {
-    "141": {
-      "categories": {
-        "III": {
-          "available": 0,
-          "price": "65.00 €"
-        },
-        "III (ermäßigt)": {
-          "available": 0,
-          "price": "40.00 €"
-        },
-        "IV": {
-          "available": 0,
-          "price": "55.00 €"
-        },
-        "IV (ermäßigt)": {
-          "available": 0,
-          "price": "40.00 €"
-        },
-        "V": {
-          "available": 0,
-          "price": "30.00 €"
-        }
-      },
-      "date": "18.12.2026 20:30",
-      "title": "FC Bayern München - Werder Bremen"
-    },
     "142": {
       "categories": {
         "III": {
