@@ -18,6 +18,24 @@
       },
       "date": "13.01.2027 20:30",
       "title": "FC Bayern München - Bayer Leverkusen"
+    },
+    "143": {
+      "categories": {
+        "III": {
+          "available": 20,
+          "price": "75.00 €"
+        },
+        "III (ermäßigt)": {
+          "available": 1,
+          "price": "45.00 €"
+        },
+        "V": {
+          "available": 11,
+          "price": "35.00 €"
+        }
+      },
+      "date": "27.01.2027 21:00",
+      "title": "FC Bayern München - Real Betis"
     }
   }
 }
