@@ -36,6 +36,20 @@
       },
       "date": "27.01.2027 21:00",
       "title": "FC Bayern München - Real Betis"
+    },
+    "144": {
+      "categories": {
+        "III": {
+          "available": 10,
+          "price": "65.00 €"
+        },
+        "III (ermäßigt)": {
+          "available": 3,
+          "price": "40.00 €"
+        }
+      },
+      "date": "30.01.2027 18:30",
+      "title": "FC Bayern München - Schalke 04"
     }
   }
 }
